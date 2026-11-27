@@ -1,0 +1,19 @@
+﻿{
+  "name": "desk-brief",
+  "productName": "桌面简报",
+  "version": "0.1.0",
+  "description": "常驻桌面的实时信息简报：多源资讯、自选行情，随时一眼。",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo"
+  },
+  "dependencies": {
+    "koffi": "^2.9.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "electron": "33.4.11"
+  }
+}
